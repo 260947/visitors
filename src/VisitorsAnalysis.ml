@@ -41,9 +41,9 @@ let classify (s : string) : classification =
       let token1 = Lexer.token lexbuf in
       let token2 = Lexer.token lexbuf in
       match token1, token2 with
-      | Parser.LIDENT _, Parser.EOF ->
+      | Ocaml_common.Parser.LIDENT _, Ocaml_common.Parser.EOF ->
          LIDENT
-      | Parser.UIDENT _, Parser.EOF ->
+      | Ocaml_common.Parser.UIDENT _, Ocaml_common.Parser.EOF ->
          UIDENT
       | _, _ ->
          OTHER
