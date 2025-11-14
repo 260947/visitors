@@ -1,6 +1,6 @@
 (lang dune 2.0)
 (name visitors)
-(version unreleased)
+(version 20251114)
 (package
   (name visitors)
 )
